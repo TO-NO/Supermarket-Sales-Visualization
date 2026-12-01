@@ -1,0 +1,14 @@
+{
+  "name": "Supermarket Sales - Clean Blue",
+  "dataColors": [
+    "#2563EB",
+    "#0F766E",
+    "#F59E0B",
+    "#7C3AED",
+    "#DB2777",
+    "#64748B"
+  ],
+  "background": "#F4F7FB",
+  "foreground": "#172B4D",
+  "tableAccent": "#2563EB"
+}
