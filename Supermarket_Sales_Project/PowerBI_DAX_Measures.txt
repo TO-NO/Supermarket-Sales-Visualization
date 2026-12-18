@@ -1,0 +1,22 @@
+-- Create these measures in Power BI (Modeling > New measure)
+Total Sales = SUM('Supermarket_Sales_Analysis'[Total_Sales_EGP])
+
+Gross Income = SUM('Supermarket_Sales_Analysis'[Gross_Income_EGP])
+
+Total Transactions = DISTINCTCOUNT('Supermarket_Sales_Analysis'[Invoice_ID])
+
+Average Customer Rating = AVERAGE('Supermarket_Sales_Analysis'[Customer_Rating])
+
+Quantity Sold = SUM('Supermarket_Sales_Analysis'[Quantity])
+
+Average Sale per Transaction = DIVIDE([Total Sales], [Total Transactions])
+
+Total Tax = SUM('Supermarket_Sales_Analysis'[Tax_14pct_EGP])
+
+-- Suggested visuals:
+-- Cards: Total Sales, Gross Income, Total Transactions, Average Customer Rating
+-- Line chart: Date (Month) on X-axis, Total Sales on Y-axis
+-- Clustered bar: Product_Category / Total Sales
+-- Bar: Branch / Total Sales
+-- Donut: Payment_Method / Total Sales
+-- Donut: Gender / Total Sales
